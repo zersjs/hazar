@@ -8,7 +8,7 @@ export const metadata: Metadata = {
 
 const contactMethods = [
   { label: "Email", value: "hello@zers.dev", href: "mailto:zersxae@gmail.com" },
-  { label: "GitHub", value: "@zers", href: "https://github.com/zers" },
+  { label: "GitHub", value: "@zers", href: "https://github.com/zersjs" },
 ];
 
 export default function ContactPage() {
